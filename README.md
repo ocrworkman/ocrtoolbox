@@ -34,6 +34,13 @@ ocrtoolbox ocr ./samples/test.png --format json
 
 See [docs/backends.md](docs/backends.md) for request/response details. Pricing and quota policies are subject to each provider's published documentation.
 
+### Machine-readable API docs (zndjs backend)
+
+- `/llms.txt`: https://www.zndjs.cn:8888/llms.txt
+- `/docs.md`: https://www.zndjs.cn:8888/docs.md
+- curated OpenAPI (only `/ocr` and `/chaxun1`): https://www.zndjs.cn:8888/openapi-ocr.json
+- pricing: 1 CNY = 10,000 credits (30 days); POST `/ocr` with `token`, `method` (1 or 2), `image` (raw base64, no `data:` prefix); 10 free credits per IP per day (deducted by method, empty token allowed).
+
 ## MCP setup
 
 `ocrtoolbox` exposes four stdio MCP tools:
