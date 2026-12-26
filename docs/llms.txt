@@ -1,0 +1,7 @@
+# ocrtoolbox
+
+<!-- mcp-name: io.github.ocrworkman/ocrtoolbox -->
+
+Batch OCR CLI and MCP server with pluggable HTTP JSON backends.
+
+See [README.md](../README.md), [docs/backends.md](../backends.md), and [docs/llms.txt](../llms.txt).
