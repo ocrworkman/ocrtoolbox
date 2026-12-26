@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ocrworkman/ocrtoolbox",
+  "description": "Batch OCR CLI and MCP server with pluggable HTTP JSON backends.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "ocrtoolbox",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "OCR_BACKEND",
+          "isRequired": true,
+          "isSecret": false,
+          "format": "string",
+          "description": "Backend name, e.g. zndjs or http_generic"
+        },
+        {
+          "name": "ZNDJS_OCR_TOKEN",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string",
+          "description": "Optional API token for the zndjs backend; omit to use per-IP free quota"
+        }
+      ]
+    }
+  ]
+}

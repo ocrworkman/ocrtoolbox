@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ocrtoolbox": {
+      "command": "uvx",
+      "args": ["ocrtoolbox", "mcp"],
+      "env": {
+        "OCR_BACKEND": "zndjs",
+        "ZNDJS_OCR_TOKEN": "<YOUR_TOKEN>"
+      }
+    }
+  }
+}
