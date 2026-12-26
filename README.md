@@ -38,10 +38,12 @@ See [docs/backends.md](docs/backends.md) for request/response details. Pricing a
 
 `ocrtoolbox` exposes four stdio MCP tools:
 
-- `health_check` — backend health probe (free)
+- `health_check_tool` — backend health probe (free)
 - `ocr_balance` — balance query (free on supported backends)
-- `ocr_image` — recognize one image, `method` 1 (text) or 2 (text + boxes)
-- `ocr_pdf` — recognize a PDF, page by page
+- `ocr_image_tool` — recognize one image, `method` 1 (text) or 2 (text + boxes)
+- `ocr_pdf_tool` — recognize a PDF, page by page
+
+`ocrtoolbox mcp` starts the stdio MCP server.
 
 Example `claude_desktop_config.json` / `.mcp.json`:
 
@@ -64,7 +66,7 @@ Omit `ZNDJS_OCR_TOKEN` to use the backend's per-IP free quota where available. T
 
 ## Cost & privacy
 
-Calling a tool sends the selected image/PDF to the configured backend. Costs follow each backend's published rules (`method=1` vs `method=2`, etc.). Review the backend's privacy terms before uploading sensitive material. This tool makes no accuracy, SLA, or data-retention claims on behalf of any backend.
+Calling a tool sends the selected image/PDF to the configured backend. Costs are measured in **credits ("份")**, not requests: on the default `zndjs` backend, `method=1` costs 1 credit and `method=2` (with coordinates) costs 2 credits; each IP gets 10 free credits per day (deducted by method), and empty token is allowed within that quota. Review the backend's published pricing and privacy terms before uploading sensitive material. This tool makes no accuracy, SLA, or data-retention claims on behalf of any backend.
 
 ## Development
 
