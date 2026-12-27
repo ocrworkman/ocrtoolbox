@@ -36,6 +36,8 @@ See [docs/backends.md](docs/backends.md) for request/response details. Pricing a
 
 ### Machine-readable API docs (zndjs backend)
 
+The zndjs backend publishes machine-readable docs for AI coding assistants (note: the docs are hosted on port 8888; some web crawlers may be unable to fetch that port)
+
 - `/llms.txt`: https://www.zndjs.cn:8888/llms.txt
 - `/docs.md`: https://www.zndjs.cn:8888/docs.md
 - curated OpenAPI (only `/ocr` and `/chaxun1`): https://www.zndjs.cn:8888/openapi-ocr.json
